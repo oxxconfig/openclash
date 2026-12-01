@@ -2,6 +2,7 @@
 DOMAIN-SUFFIX,mmstat.com
 DOMAIN,s-gm.mmstat.com
 DOMAIN,gm.mmstat.com
+DOMAIN,ynuf.aliapp.org
 DOMAIN-SUFFIX,aliapp.org
 DOMAIN-SUFFIX,arms-retcode.aliyuncs.com
 DOMAIN-SUFFIX,log.aliyuncs.com
@@ -14,12 +15,19 @@ DOMAIN-SUFFIX,volces.com
 DOMAIN-SUFFIX,pingtas.qq.com
 DOMAIN-SUFFIX,beacon.qq.com
 DOMAIN-SUFFIX,trace.qq.com
+DOMAIN,aisulab.qq.com
 DOMAIN-SUFFIX,mta.qq.com
+DOMAIN,sngmta.qq.com
 DOMAIN-SUFFIX,bugly.qq.com
 DOMAIN-SUFFIX,hm.baidu.com
 DOMAIN-SUFFIX,tongji.baidu.com
+DOMAIN,himg.bdimg.com
+DOMAIN,pos.baidu.com
+DOMAIN,push.zhanzhang.baidu.com
 DOMAIN-SUFFIX,sensorsdata.cn
 DOMAIN-SUFFIX,growingio.com
+DOMAIN-SUFFIX,datayi.cn
+DOMAIN,jiyanapi.cpolar.cn
 DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,googletagmanager.com
 DOMAIN-SUFFIX,doubleclick.net
@@ -34,6 +42,7 @@ DOMAIN-SUFFIX,newrelic.com
 DOMAIN-SUFFIX,appsflyer.com
 DOMAIN-SUFFIX,adjust.com
 DOMAIN-SUFFIX,branch.io
+DOMAIN-SUFFIX,crashlytics.com
 
 # IP 查询 / 归属地 / 数据库与网络检测类
 DOMAIN-SUFFIX,api.myip.com
