@@ -102,4 +102,6 @@ DOMAIN-SUFFIX,dujiaoshou.im
 DOMAIN-SUFFIX,dujiaoshouai.com
 # DDNSTO 自身穿透
 PROCESS-NAME,ddnspod
+# 夸克
+DOMAIN-SUFFIX,quark.cn
 
