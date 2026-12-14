@@ -31,6 +31,12 @@ DOMAIN-SUFFIX,cyberguard.best
 DOMAIN-SUFFIX,naiyovpn.com
 DOMAIN-SUFFIX,glados.one
 DOMAIN-SUFFIX,glados.network
+DOMAIN-SUFFIX,flower.yt
+DOMAIN-SUFFIX,flowercloud.net
+DOMAIN-SUFFIX,api-flowercloud.com
+DOMAIN-SUFFIX,huacloud.dev
+DOMAIN-SUFFIX,flowercloudfreevpn.com
+DOMAIN-SUFFIX,getflowercloud.com
 # Umami 官方提供的 Cloud（云托管）版本
 DOMAIN-SUFFIX,umami.is 
 DOMAIN-SUFFIX,umami.dev
