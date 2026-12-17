@@ -63,7 +63,6 @@ DOMAIN,www.libvideo.com
 DOMAIN,www.msftconnecttest.com
 DOMAIN,www.msftncsi.com
 DOMAIN,www.yxssp.com
-DOMAIN-KEYWORD,tmall.com
 PROCESS-NAME,DownloadService.exe
 PROCESS-NAME,Folx.exe
 PROCESS-NAME,NetTransport.exe
